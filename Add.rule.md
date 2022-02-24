@@ -14,3 +14,14 @@ dclick = 64 (нажатие левой кнопки мышки)
 uclick = 128 (отпускание левой кнопки мышки)
 move = 256
 hover = 512 (меняет курсок в состояние pointer)
+
+примеры:
+
+Add.rule({
+'a': 'left', 'd': 'right',
+'w': 'up', 's': 'down'
+});
+
+или
+
+Add.rule('a', 'left', 'd', 'right', 'w', 'up', 's', 'down');
