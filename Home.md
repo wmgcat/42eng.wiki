@@ -66,3 +66,7 @@ let canvas = Add.canvas(() => {
 canvas.update();
 Eng.console.show(canvas.cvs);
 ```
+
+# Основные методы
+
+## Шаблоны для объектов
