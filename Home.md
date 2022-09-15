@@ -77,3 +77,17 @@ Eng.console.show(canvas.cvs);
 | initialize | Запускается при старте уровня |
 | update | Выполняется каждый шаг игры, не работает при значении pause = true; |
 | draw(func) | Отрисовка графики объекта, работает даже во время паузы |
+
+Пример создания шаблона для объекта:
+```js
+let template = Obj.init('test');
+template.text = "я тестер";
+
+let update = t => {
+  Search.search('test').forEach(obj => {
+   obj.draw(cvs => {
+    gr.text(obj.text, obj.x, obj.y);
+   });
+  });
+}
+```
