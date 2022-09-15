@@ -31,7 +31,7 @@
 ```mermaid
 graph TD;
     Index-->Engine;
-    Index-->Update;
+    Index-->Game;
     Engine-->Game;
     Game-->Other;
 ```
