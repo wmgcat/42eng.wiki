@@ -97,8 +97,8 @@ let update = t => {
 Принцип работы отрисовки внутри движка:
 ```mermaid
 graph TD;
-    "Первый запуск"-->Engine;
-    "Первый запуск"-->Update;
+    initialize-->Engine;
+    initialize-->Update;
     Engine-->Update;
     Update-->Other;
 ```
