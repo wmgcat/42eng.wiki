@@ -32,8 +32,8 @@
 graph TD;
     Index-->Engine;
     Index-->Update;
-    Engine-->Update;
-    Update-->Other;
+    Engine-->Game;
+    Game-->Other;
 ```
 Пример запускаемого браузером файла:
 ```html
