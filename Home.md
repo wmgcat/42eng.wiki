@@ -10,3 +10,4 @@ _game engine on the clean javascript! used canvas2d (on the future: webgl) and s
 * socket
 * collision
 * particle
+* byte
