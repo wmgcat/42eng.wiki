@@ -1,0 +1,5 @@
+tm = timer.create(x, multi)
+tm.check(loop)
+tm.delta()
+tm.count()
+tm.reset(x)
