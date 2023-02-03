@@ -4,12 +4,12 @@ _game engine on the clean javascript! used canvas2d (on the future: webgl) and s
 ![42eng-title](https://github.com/wmgcat/42eng/blob/master/media/42eng.png)
 
 ## modules
-* [math](https://github.com/wmgcat/42eng/wiki/math)
-* [timer](https://github.com/wmgcat/42eng/wiki/timer)
-* [search](https://github.com/wmgcat/42eng/wiki/search)
-* [graphics](https://github.com/wmgcat/42eng/wiki/graphics)
-* [image](https://github.com/wmgcat/42eng/wiki/image)
-* [socket](https://github.com/wmgcat/42eng/wiki/socket)
+* [math](https://github.com/wmgcat/42eng/wiki/modules#math)
+* [timer](https://github.com/wmgcat/42eng/wiki/modules#timer)
+* [search](https://github.com/wmgcat/42eng/wiki/modules#search)
+* [graphics](https://github.com/wmgcat/42eng/wiki/modules#graphics)
+* [image](https://github.com/wmgcat/42eng/wiki/modules#image)
+* [socket](https://github.com/wmgcat/42eng/wiki/modules#socket)
 * collision
 * particle
 * byte
