@@ -1,0 +1,45 @@
+## math
+* math.distance(x1, y1, x2, y2) — search distance A to B points;
+* math.direction(x1, y1, x2, y2) — search direction A to B points;
+* math.sign(x) — return x to -1, 0, 1;
+* math.clamp(x, min, max) — clamp x to min/max;
+* math.torad(x) — return radians;
+* math.todeg(x) — return degreeds;
+* math.distanddir(x1, y1, x2, y2) - return object (dist, dir);
+* math.log(x, y) — return log;
+* math.lerp(a, b, step) — return A to B with step (0..1);
+
+## timer
+* timer.create(x, multi) — return timer object;
+* timer.check(loop) — return true if timer is done. if loop = true, timer is not reset;
+* timer.delta() — return delta timer (0-1);
+* timer.count() - return count timer done;
+* timer.reset(x) - reset timer to start point or to x point;
+
+## search
+* search.distance(name, x, y, distance, offset=0) — return finded objects with assign name and distance;
+* search.id(id) — return object finded for id;
+* search.search(name) — return objects with finded names, if name = 'all' return all exist objects;
+* search.count(name) — return count of objects;
+* search.key(name, key, value) — return objects with finded name and key values;
+
+## graphics
+* Add.font(name, path) — added font and return true;
+* graphics.init(canvas) — return graphics object;
+* graphics.save(function) — save params under run function and load them before;
+* graphics.rect(x, y, w, h, colour='#000', alpha, type='fill', widthLine) — draw rectangle (type: fill or stroke);
+* graphics.round(x, y, w, h, range, colour='#000', alpha, type='fill', widthLine) — draw roundtangle;
+* graphics.circle(x, y, rad, start, end, colour='#000', alpha, type='fill', widthLine)  — draw circle, start and end - radians;
+* graphics.ellipse(x, y, w, h, colour='#000', alpha, type='fill', widthLine) — draw ellipse;
+* graphics.len(text, size=10, font='Arial') — return width text, work with lang.use;
+* graphics.text(text, x, y, colour='#000', alpha, size=10, font='Arial', type='fill', align, widthLine) — draw text, align: horizontal-vertical, when (horizontal: left, right, center, vertical: top, bottom, middle);
+* graphics.wtext(text, x, y, width, colour='#000', alpha, size=10, font='Arial', type='fill', align, lw) — draw text with width;
+
+## image
+* Add.image(paths) — added images;
+* image.init(path, left, top, w, h, xoff, yoff, count) — add image on spritelist;
+* image.draw(canvas, x, y, w, h, alpha, xscale, yscale, rotate) — draw image in canvas;
+
+## socket
+* socket.init(ip='localhost', port=8080, update) — connect to server, update is function with params server object data;
+* socket.send(type, data) — send data to server;
