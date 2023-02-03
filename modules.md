@@ -43,3 +43,11 @@
 ## socket
 * socket.init(ip='localhost', port=8080, update) — connect to server, update is function with params server object data;
 * socket.send(type, data) — send data to server;
+
+## collision
+* collision.rect(px, py, x, y, w, h) — return true if point in rectangle;
+* collision.circle(px, py, x, y, range) — return true if point in circle;
+* collision.mouse.rect(x, y, w, h) — return true if mouse in rectangle;
+* collision.mouse.grect(x, y, w, h) — return true if GUI mouse in rectangle;
+* collision.mouse.circle(x, y, range) — return true if mouse in circle;
+* collision.mouse.gcircle(x, y, range) — return true if GUI mouse in circle;
