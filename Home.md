@@ -6,7 +6,7 @@ _game engine on the clean javascript! used canvas2d (on the future: webgl) and s
 ## modules
 * [math](https://github.com/wmgcat/42eng/wiki/math)
 * [timer](https://github.com/wmgcat/42eng/wiki/timer)
-* search
+* [search](https://github.com/wmgcat/42eng/wiki/search)
 * graphics
 * image
 * socket
