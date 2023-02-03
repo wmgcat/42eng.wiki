@@ -60,3 +60,10 @@
 > * alpha, alpha_start, alpha_end — alpha particle;
 > * scale, scale_start, scale_end — scale particle;
 * Add.emitter(params, x, y, count, range, gui) - added particles to range, gui - true/false;
+
+## byte
+* byte.add(keys) — add keys to key;
+* byte.check(keys) - return true if keys in key;
+* byte.clear(keys) — clear keys in key, if no arguments — all clean keys;
+> keys: up, left, right, down, active, mode;
+> mouse: uclick, dclick, move, hover;
