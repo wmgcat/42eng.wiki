@@ -59,3 +59,4 @@
 > * angle, angle_start, angle_end — rotate particle;
 > * alpha, alpha_start, alpha_end — alpha particle;
 > * scale, scale_start, scale_end — scale particle;
+* Add.emitter(params, x, y, count, range, gui) - added particles to range, gui - true/false;
