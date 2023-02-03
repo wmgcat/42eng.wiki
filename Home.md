@@ -8,7 +8,7 @@ _game engine on the clean javascript! used canvas2d (on the future: webgl) and s
 * [timer](https://github.com/wmgcat/42eng/wiki/timer)
 * [search](https://github.com/wmgcat/42eng/wiki/search)
 * [graphics](https://github.com/wmgcat/42eng/wiki/graphics)
-* image
+* [image](https://github.com/wmgcat/42eng/wiki/image)
 * socket
 * collision
 * particle
