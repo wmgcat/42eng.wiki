@@ -54,8 +54,8 @@
 
 ## particle
 * particle.create(params, x, y, gui) — added particle with params:
-> image, frame_spd, frame, is_randomize - work with image module;
-> life — timer of life particle;
-> angle, angle_start, angle_end — rotate particle;
-> alpha, alpha_start, alpha_end — alpha particle;
-> scale, scale_start, scale_end — scale particle;
+> * image, frame_spd, frame, is_randomize - work with image module;
+> * life — timer of life particle;
+> * angle, angle_start, angle_end — rotate particle;
+> * alpha, alpha_start, alpha_end — alpha particle;
+> * scale, scale_start, scale_end — scale particle;
