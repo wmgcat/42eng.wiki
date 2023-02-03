@@ -1,0 +1,10 @@
+* Add.font(name, path) — added font and return true;
+* graphics.init(canvas) — return graphics object;
+* graphics.save(function) — save params under run function and load them before;
+* graphics.rect(x, y, w, h, colour='#000', alpha, type='fill', widthLine) — draw rectangle (type: fill or stroke);
+* graphics.round(x, y, w, h, range, colour='#000', alpha, type='fill', widthLine) — draw roundtangle;
+* graphics.circle(x, y, rad, start, end, colour='#000', alpha, type='fill', widthLine)  — draw circle, start and end - radians;
+* graphics.ellipse(x, y, w, h, colour='#000', alpha, type='fill', widthLine) — draw ellipse;
+* graphics.len(text, size=10, font='Arial') — return width text, work with lang.use;
+* graphics.text(text, x, y, colour='#000', alpha, size=10, font='Arial', type='fill', align, widthLine) — draw text, align: horizontal-vertical, when (horizontal: left, right, center, vertical: top, bottom, middle);
+* graphics.wtext(text, x, y, width, colour='#000', alpha, size=10, font='Arial', type='fill', align, lw) — draw text with width;
