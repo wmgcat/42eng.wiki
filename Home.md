@@ -2,6 +2,7 @@
 
 ## about
 _game engine on the clean javascript! used canvas2d (on the future: webgl) and system of modules._
+![model-title](https://github.com/wmgcat/42eng/blob/master/media/model.png)
 * [setup](https://github.com/wmgcat/42eng/wiki/eng.js#setup)
 * [cfg](https://github.com/wmgcat/42eng/wiki/eng.js#cfg)
 * [functions](https://github.com/wmgcat/42eng/wiki/eng.js#functions)
