@@ -18,3 +18,4 @@ _game engine on the clean javascript! used canvas2d (on the future: webgl) and s
 * [collision](https://github.com/wmgcat/42eng/wiki/modules#collision)
 * [particle](https://github.com/wmgcat/42eng/wiki/modules#particle)
 * [byte](https://github.com/wmgcat/42eng/wiki/modules#byte)
+* [save](https://github.com/wmgcat/42eng/wiki/modules#save)
