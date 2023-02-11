@@ -67,3 +67,7 @@
 * byte.clear(keys) — clear keys in key, if no arguments — all clean keys;
 > * keys: up, left, right, down, active, mode;
 > * mouse: uclick, dclick, move, hover;
+
+## save
+* save.save(data, is_cloud=false) — saving localStorage/cloud data, if data is Object, it to convert JSON.stringify;
+* save.load(key, is_cloud=false) — loading localStorage/cloud data, return data if key is finded;
