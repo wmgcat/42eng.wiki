@@ -71,6 +71,8 @@
 ## save
 * save.save(data, is_cloud=false) — saving localStorage/cloud data, if data is Object, it to convert JSON.stringify;
 * save.load(key, is_cloud=false) — loading localStorage/cloud data, return data if key finded;
+* save.check(key, is_cloud=false) — return true if key is exist;
+* save.clear(key, is_cloud=false) — clear key in localStorage/cloud data;
 
 ## language
 * Add.language(path, short, is_first=false) — loading language pack;
