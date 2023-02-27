@@ -77,3 +77,6 @@
 ## language
 * Add.language(path, short, is_first=false) — loading language pack;
 * language.use(text, arg0..N) — translate text with path (example: ach.food), if need to use arguments, using %s (example: ach.food %s);
+
+## audio
+it's coming...
