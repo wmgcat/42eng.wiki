@@ -15,16 +15,15 @@ _this game engine wrote on clean javascript. it uses canvas 2d and system of mod
 | name |
 | --- |
 | [math](https://github.com/wmgcat/42eng/wiki/modules#math) |
-* [math](https://github.com/wmgcat/42eng/wiki/modules#math)
-* [timer](https://github.com/wmgcat/42eng/wiki/modules#timer)
-* [search](https://github.com/wmgcat/42eng/wiki/modules#search)
-* [graphics](https://github.com/wmgcat/42eng/wiki/modules#graphics)
-* [image](https://github.com/wmgcat/42eng/wiki/modules#image)
-* [socket](https://github.com/wmgcat/42eng/wiki/modules#socket)
-* [collision](https://github.com/wmgcat/42eng/wiki/modules#collision)
-* [particle](https://github.com/wmgcat/42eng/wiki/modules#particle)
-* [byte](https://github.com/wmgcat/42eng/wiki/modules#byte)
-* [save](https://github.com/wmgcat/42eng/wiki/modules#save)
-* [language](https://github.com/wmgcat/42eng/wiki/modules#language)
-* [audio](https://github.com/wmgcat/42eng/wiki/modules#audio)
-* [vector](https://github.com/wmgcat/42eng/wiki/modules#vector)
+| [timer](https://github.com/wmgcat/42eng/wiki/modules#timer) |
+| [search](https://github.com/wmgcat/42eng/wiki/modules#search) |
+| [graphics](https://github.com/wmgcat/42eng/wiki/modules#graphics) |
+| [image](https://github.com/wmgcat/42eng/wiki/modules#image) |
+| [socket](https://github.com/wmgcat/42eng/wiki/modules#socket) |
+| [collision](https://github.com/wmgcat/42eng/wiki/modules#collision) |
+| [particle](https://github.com/wmgcat/42eng/wiki/modules#particle) |
+| [byte](https://github.com/wmgcat/42eng/wiki/modules#byte) |
+| [save](https://github.com/wmgcat/42eng/wiki/modules#save) |
+| [language](https://github.com/wmgcat/42eng/wiki/modules#language) |
+| [audio](https://github.com/wmgcat/42eng/wiki/modules#audio) |
+| [vector](https://github.com/wmgcat/42eng/wiki/modules#vector) |
