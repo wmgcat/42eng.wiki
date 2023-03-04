@@ -74,7 +74,7 @@ canvas.update();
 | Eng.console() | return info about engine |
 
 ## error codes
-| code | description |
-| --- | --- |
-| 1 | NOFILE |
-| 2 | NOSUPPORT |
+| code | key | description |
+| --- | --- | --- |
+| 1 | NOFILE | File is not find |
+| 2 | NOSUPPORT | Technology is not support |
