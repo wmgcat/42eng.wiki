@@ -12,8 +12,6 @@ _this game engine wrote on clean javascript. it uses canvas 2d and system of mod
 * [editor](https://github.com/wmgcat/editor)
 
 ## modules
-| name |
-| --- |
 | [math](https://github.com/wmgcat/42eng/wiki/modules#math) |
 | [timer](https://github.com/wmgcat/42eng/wiki/modules#timer) |
 | [search](https://github.com/wmgcat/42eng/wiki/modules#search) |
