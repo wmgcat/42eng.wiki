@@ -1,4 +1,15 @@
 ## setup
+`
+cfg.debug = true;
+let canvas = Add.canvas(() => {
+  Add.debug('hello world!');
+}, t => {
+
+}, procent => {
+
+});
+canvas.update();
+`
 
 ## cfg
 * title - default is '42eng.js', change it to project name
