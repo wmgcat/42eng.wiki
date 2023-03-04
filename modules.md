@@ -14,11 +14,13 @@
 
 ## timer
 ![timer](https://github.com/wmgcat/42eng/blob/master/media/banner/timer.png)
-* timer.create(x, multi) — return timer object
-* timer.check(loop) — return true if timer is done. if loop = true, timer is not reset
-* timer.delta() — return delta timer (0-1)
-* timer.count() - return counter timer done
-* timer.reset(x) - reset timer to start point or to x point
+| method | description |
+| --- | --- |
+| timer.create(x, multi) | return timer object |
+| timer.check(loop) | return true if timer is done. if loop = true, timer is not reset |
+| timer.delta() | return delta timer (0-1) |
+| timer.count() | return counter timer done |
+| timer.reset(x) | reset timer to start point or to x point |
 
 ## search
 ![math](https://github.com/wmgcat/42eng/blob/master/media/banner/math.png)
