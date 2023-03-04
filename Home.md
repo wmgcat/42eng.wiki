@@ -13,7 +13,7 @@ _this game engine wrote on clean javascript. it uses canvas 2d and system of mod
 
 ## modules
 | 1 | 2 |
-| --- |
+| --- | --- |
 | [math](https://github.com/wmgcat/42eng/wiki/modules#math) | [timer](https://github.com/wmgcat/42eng/wiki/modules#timer) |
 | [search](https://github.com/wmgcat/42eng/wiki/modules#search) | [graphics](https://github.com/wmgcat/42eng/wiki/modules#graphics) |
 | [image](https://github.com/wmgcat/42eng/wiki/modules#image) | [socket](https://github.com/wmgcat/42eng/wiki/modules#socket) |
