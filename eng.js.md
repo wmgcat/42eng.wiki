@@ -42,12 +42,6 @@ canvas.update();
 | debug | mode view Add.debug logs on console, default is false |
 | grid | map grid, default is 32 |
 | zoom | scale all game objects, default is 1 |
-| window |
-* width - set canvas width, default is 800
-* height - set canvas height, default is 600
-* fullscreen - set canvas to full webpage site and set width/height is 100%
-* id - element id for canvas, if id not found that create new canvas auto, default is game
-|
 | modulepath | default path to folder of modules, default is './modules/' |
 build:
 | parametr | description |
