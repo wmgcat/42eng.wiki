@@ -1,6 +1,6 @@
 ## setup
 index.html:
-```
+```html
 <!doctype html>
 <html>
   <head>
@@ -23,7 +23,7 @@ index.html:
 </html>
 ```
 game.js:
-```
+```js
 cfg.debug = true;
 let canvas = Add.canvas(() => {
   Add.debug('hello world!');
