@@ -11,6 +11,7 @@
 * math.lerp(a, b, step) — return A to B with step (0..1);
 
 ## timer
+![math](https://github.com/wmgcat/42eng/blob/master/media/banner/math.png)
 * timer.create(x, multi) — return timer object;
 * timer.check(loop) — return true if timer is done. if loop = true, timer is not reset;
 * timer.delta() — return delta timer (0-1);
@@ -18,6 +19,7 @@
 * timer.reset(x) - reset timer to start point or to x point;
 
 ## search
+![math](https://github.com/wmgcat/42eng/blob/master/media/banner/math.png)
 * search.distance(name, x, y, distance, offset=0) — return finded objects with assign name and distance;
 * search.id(id) — return object finded for id;
 * search.search(name) — return objects with finded names, if name = 'all' return all exist objects;
@@ -25,6 +27,7 @@
 * search.key(name, key, value) — return objects with finded name and key values;
 
 ## graphics
+![math](https://github.com/wmgcat/42eng/blob/master/media/banner/math.png)
 * Add.font(name, path) — added font and return true;
 * graphics.init(canvas) — return graphics object;
 * graphics.save(function) — save params under run function and load them before;
@@ -37,15 +40,18 @@
 * graphics.wtext(text, x, y, width, colour='#000', alpha, size=10, font='Arial', type='fill', align, lw) — draw text with width;
 
 ## image
+![math](https://github.com/wmgcat/42eng/blob/master/media/banner/math.png)
 * Add.image(paths) — added images;
 * image.create(path, left, top, w, h, xoff, yoff, count) — add image on spritelist;
 * image.draw(canvas, x, y, w, h, alpha, xscale, yscale, rotate) — draw image in canvas;
 
 ## socket
+![math](https://github.com/wmgcat/42eng/blob/master/media/banner/math.png)
 * socket.init(ip='localhost', port=8080, update) — connect to server, update is function with params server object data;
 * socket.send(type, data) — send data to server;
 
 ## collision
+![math](https://github.com/wmgcat/42eng/blob/master/media/banner/math.png)
 * collision.rect(px, py, x, y, w, h) — return true if point in rectangle;
 * collision.circle(px, py, x, y, range) — return true if point in circle;
 * collision.mouse.rect(x, y, w, h) — return true if mouse in rectangle;
@@ -54,6 +60,7 @@
 * collision.mouse.gcircle(x, y, range) — return true if GUI mouse in circle;
 
 ## particle
+![math](https://github.com/wmgcat/42eng/blob/master/media/banner/math.png)
 * particle.create(params, x, y, gui) — added particle with params:
 > * image, frame_spd, frame, is_randomize - work with image module;
 > * life — timer of life particle;
@@ -63,6 +70,7 @@
 * Add.emitter(params, x, y, count, range, gui) - added particles to range, gui - true/false;
 
 ## byte
+![math](https://github.com/wmgcat/42eng/blob/master/media/banner/math.png)
 * byte.add(keys) — add keys to key;
 * byte.check(keys) - return true if keys in key;
 * byte.clear(keys) — clear keys in key, if no arguments — all clean keys;
@@ -70,19 +78,23 @@
 > * mouse: uclick, dclick, move, hover;
 
 ## save
+![math](https://github.com/wmgcat/42eng/blob/master/media/banner/math.png)
 * save.save(data, is_cloud=false) — saving localStorage/cloud data, if data is Object, it to convert JSON.stringify;
 * save.load(key, is_cloud=false) — loading localStorage/cloud data, return data if key finded;
 * save.check(key, is_cloud=false) — return true if key is exist;
 * save.clear(key, is_cloud=false) — clear key in localStorage/cloud data;
 
 ## language
+![math](https://github.com/wmgcat/42eng/blob/master/media/banner/math.png)
 * Add.language(path, short, is_first=false) — loading language pack;
 * language.use(text, arg0..N) — translate text with path (example: ach.food), if need to use arguments, using %s (example: ach.food %s);
 
 ## audio
+![math](https://github.com/wmgcat/42eng/blob/master/media/banner/math.png)
 it's coming...
 
 ## vector
+![math](https://github.com/wmgcat/42eng/blob/master/media/banner/math.png)
 * vector.create(...args) - added vector (alternative new Vector(...args));
 * vector.add(x, y) - added point to vector;
 * vector.sum(x, y=x, or Vector) - sum all points to x, y (or only x for all params), or other Vector's points;
