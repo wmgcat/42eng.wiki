@@ -80,3 +80,10 @@
 
 ## audio
 it's coming...
+
+## vector
+* vector.create(...args) - added vector (alternative new Vector(...args));
+* vector.add(x, y) - added point to vector;
+* vector.sum(x, y=x, or Vector) - sum all points to x, y (or only x for all params), or other Vector's points;
+* vector.multi(x, y=x or Vector) - it's same thing vector.sum but multiply;
+* vector.clear(start, count=1) - clear points, if no arguments that clear all points;
