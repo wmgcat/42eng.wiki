@@ -20,4 +20,4 @@ _this game engine wrote on clean javascript. it uses canvas 2d and system of mod
 | [collision](https://github.com/wmgcat/42eng/wiki/modules#collision) | [particle](https://github.com/wmgcat/42eng/wiki/modules#particle) |
 | [byte](https://github.com/wmgcat/42eng/wiki/modules#byte) | [save](https://github.com/wmgcat/42eng/wiki/modules#save) |
 | [language](https://github.com/wmgcat/42eng/wiki/modules#language) | [audio](https://github.com/wmgcat/42eng/wiki/modules#audio) |
-| [vector](https://github.com/wmgcat/42eng/wiki/modules#vector) |
+| [vector](https://github.com/wmgcat/42eng/wiki/modules#vector) | |
