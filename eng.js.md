@@ -59,7 +59,6 @@ canvas.update();
 | id | element id for canvas, if id not found that create new canvas auto, default is game |
 
 ## functions
-
 | method | description |
 | --- | --- |
 | Add.canvas(init, update, draw) | initialize canvas game |
@@ -73,3 +72,9 @@ canvas.update();
 | Eng.id() | return uniqie id, example is '#id2874a827.2874a827.2874a827.2874a827' |
 | Eng.copy(object) | return copy of object |
 | Eng.console() | return info about engine |
+
+## error codes
+| code | description |
+| --- | --- |
+| 1 | NOFILE |
+| 2 | NOSUPPORT |
