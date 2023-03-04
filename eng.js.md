@@ -40,10 +40,7 @@ canvas.update();
 | --- | --- |
 | title | default is '42eng.js', change it to project name |
 | debug | mode view Add.debug logs on console, default is false |
-| build | 
-* v - engine version
-* href - link to this repository or game
-|
+| build | * v - engine version * href - link to this repository or game |
 | grid | map grid, default is 32 |
 | zoom | scale all game objects, default is 1 |
 | window |
