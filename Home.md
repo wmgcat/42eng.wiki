@@ -4,7 +4,7 @@
 _this game engine wrote on clean javascript. it uses canvas 2d and system of modules_
 ![model-title](https://github.com/wmgcat/42eng/blob/master/media/model.png)
 
-## main
+## setup and other
 * [setup](https://github.com/wmgcat/42eng/wiki/eng.js#setup)
 * [cfg](https://github.com/wmgcat/42eng/wiki/eng.js#cfg)
 * [functions](https://github.com/wmgcat/42eng/wiki/eng.js#functions)
