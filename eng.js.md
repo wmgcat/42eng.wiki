@@ -1,5 +1,5 @@
 ## setup
-`
+`js
 cfg.debug = true;
 let canvas = Add.canvas(() => {
   Add.debug('hello world!');
