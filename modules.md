@@ -11,7 +11,7 @@
 * math.lerp(a, b, step) — return A to B with step (0..1)
 
 ## timer
-![math](https://github.com/wmgcat/42eng/blob/master/media/banner/math.png)
+![timer](https://github.com/wmgcat/42eng/blob/master/media/banner/timer.png)
 * timer.create(x, multi) — return timer object;
 * timer.check(loop) — return true if timer is done. if loop = true, timer is not reset;
 * timer.delta() — return delta timer (0-1);
