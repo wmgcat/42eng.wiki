@@ -1,4 +1,5 @@
 ## setup
+first step to start game:
 ```
 cfg.debug = true;
 let canvas = Add.canvas(() => {
