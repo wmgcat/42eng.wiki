@@ -44,7 +44,7 @@ canvas.update();
 | zoom | scale all game objects, default is 1 |
 | modulepath | default path to folder of modules, default is './modules/' |
 
-# build:
+### build:
 | parametr | description |
 | --- | --- |
 | v | engine version |
