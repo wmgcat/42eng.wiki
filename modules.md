@@ -1,4 +1,5 @@
 ## math
+![math](https://github.com/wmgcat/42eng/blob/master/media/banner/math.png)
 * math.distance(x1, y1, x2, y2) — search distance A to B points;
 * math.direction(x1, y1, x2, y2) — search direction A to B points;
 * math.sign(x) — return x to -1, 0, 1;
