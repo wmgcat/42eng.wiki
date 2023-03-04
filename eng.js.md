@@ -52,5 +52,16 @@ canvas.update();
 
 ## functions
 
-* Add.canvas(init, update, draw) — initialize canvas game;
-* Add.object(name, x=0, y=0, id=false) — Added object from template;
+| method | description |
+| --- | --- |
+| Add.canvas(init, update, draw) | initialize canvas game |
+| Add.object(name, x=0, y=0, id=false) | Added object from template |
+| Add.script(path...) | Added scripts to project |
+| Add.error(message, code=0) | Added error message with code |
+| Add.rule(char, key, ...) | Added key binding to macros |
+| Add.gui(function) | Added method to gui draw |
+| Add.debug(text or args) | Added messages to console only if cfg.debug = true |
+| Add.module(path...) | Added module to project with cfg.modulepath support |
+| Eng.id() | return uniqie id, example is '#id2874a827.2874a827.2874a827.2874a827' |
+| Eng.copy(object) | return copy of object |
+| Eng.console() | return info about engine |
