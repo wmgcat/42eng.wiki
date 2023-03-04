@@ -1,4 +1,8 @@
 ## setup
+index.html:
+```
+
+```
 game.js:
 ```
 cfg.debug = true;
