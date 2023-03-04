@@ -12,7 +12,7 @@
 * * width - set canvas width, default is 800
 * * height - set canvas height, default is 600
 * * fullscreen - set canvas to full webpage site and set width/height is 100%
-* * id - element id for canvas, if id not found that create new canvas auto
+* * id - element id for canvas, if id not found that create new canvas auto, default is game
 * modulepath - default path to folder of modules, default is './modules/'
 
 ## functions
