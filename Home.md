@@ -22,3 +22,4 @@ _this game engine wrote on clean javascript. it uses canvas 2d and system of mod
 * [save](https://github.com/wmgcat/42eng/wiki/modules#save)
 * [language](https://github.com/wmgcat/42eng/wiki/modules#language)
 * [audio](https://github.com/wmgcat/42eng/wiki/modules#audio)
+* [vector](https://github.com/wmgcat/42eng/wiki/modules#vector)
