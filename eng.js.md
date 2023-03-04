@@ -1,5 +1,5 @@
 ## setup
-`js
+```
 cfg.debug = true;
 let canvas = Add.canvas(() => {
   Add.debug('hello world!');
@@ -9,7 +9,7 @@ let canvas = Add.canvas(() => {
 
 });
 canvas.update();
-`
+```
 
 ## cfg
 * title - default is '42eng.js', change it to project name
