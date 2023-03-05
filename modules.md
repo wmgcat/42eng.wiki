@@ -104,6 +104,16 @@ if (objs) {
 | graphics.len(text, size=10, font='Arial') | return width text, work with lang.use |
 | graphics.text(text, x, y, colour='#000', alpha, size=10, font='Arial', type='fill', align, widthLine) | draw text, align: horizontal-vertical, when (horizontal: left, right, center, vertical: top, bottom, middle) |
 | graphics.wtext(text, x, y, width, colour='#000', alpha, size=10, font='Arial', type='fill', align, lw) | draw text with width |
+| graphics.parseBB(string) | parse text to object, example: [col=#f00]hello[/col] world, you can use own tags. col - change color, shake - shake text, rainbow - ))) |
+| graphics.drawBB(text, x, y, width, colour='#000', alpha, size=10, font='Arial', type='fill', align, lw) | the same thing as graphics.wtext but using graphic.parseBB |
+
+example:
+```js
+let gr = graphics.init(canvas.cvs);
+gr.rect(10, 10, 64, 64, '#f00');
+gr.circle(48, 30, 16, 0, Math.PI * 2, '#ff0', .75);
+gr.text('hello world', 30, 32 + Math.sin(current_time * .005) * 8, '#0f0', .5, 16, 'Consolas', 'fill', 'center-middle');
+```
 
 # image
 ![image](https://github.com/wmgcat/42eng/blob/master/media/banner/image.png)
