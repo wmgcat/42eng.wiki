@@ -25,6 +25,7 @@ Add.debug(Math.cos(dir) * speed, Math.sin(dir) * speed);
 | vector.sum(x, y=x, or Vector) | sum all points to x, y (or only x for all params), or other Vector's points|
 | vector.multi(x, y=x or Vector) | it's same thing vector.sum but multiply |
 | vector.clear(start, count=1) | clear points, if no arguments that clear all points |
+| vector.draw(canvas, type='stroke', color='#000', cap='butt', join='miter') | draw vector, type=stoke/fill |
 
 example:
 ```js
