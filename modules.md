@@ -44,6 +44,13 @@ vector.draw(cvs, 'fill', '#fff');
 | math.collision.mouse.circle(x, y, range) | return true if mouse in circle |
 | math.collision.mouse.gcircle(x, y, range) | return true if GUI mouse in circle |
 
+example:
+```js
+if (math.collision.rect(10, 10, 0, 0, 32, 32)) {
+  Add.debug('this point is in rect');
+}
+```
+
 ## timer
 ![timer](https://github.com/wmgcat/42eng/blob/master/media/banner/timer.png)
 | method | description |
