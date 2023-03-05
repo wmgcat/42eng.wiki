@@ -1,17 +1,16 @@
 # math
 ![math](https://github.com/wmgcat/42eng/blob/master/media/banner/math.png)
-| method | description |
-| --- | --- |
-| math.distance(x1, y1, x2, y2) | search distance A to B points |
-| math.direction(x1, y1, x2, y2) | search direction A to B points |
-| math.sign(x) | return x to -1, 0, 1 |
-| math.clamp(x, min, max) | clamp x to min/max |
-| math.torad(x) | return radians |
-| math.todeg(x) | return degreeds |
-| math.distanddir(x1, y1, x2, y2) | return object (dist, dir) |
-| math.log(x, y) | return log |
-| math.lerp(a, b, step) | return A to B with step (0..1) |
-| math.vector(...args) | added vector (alternative new Vector(...args)) |
+| method | description | default |
+| --- | --- | --- |
+| math.distance(x1, y1, x2, y2) | search distance A to B points | undefined |
+| math.direction(x1, y1, x2, y2) | search direction A to B points | undefined |
+| math.sign(x) | return x to -1, 0, 1 | 0 |
+| math.clamp(x, min, max) | clamp x to min/max | x |
+| math.torad(x) | return radians | x |
+| math.todeg(x) | return degreeds | x |
+| math.distanddir(x1, y1, x2, y2) | return object (dist, dir) | { dist: math.distance, dir: math.direction } |
+| math.lerp(a, b, step) | return A to B with step (0..1) | a |
+| math.vector(...args) | added vector (alternative new Vector(...args)) | new Vector() |
 
 example:
 ```js
