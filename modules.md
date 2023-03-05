@@ -117,9 +117,12 @@ gr.text('hello world', 30, 32 + Math.sin(current_time * .005) * 8, '#0f0', .5, 1
 
 # image
 ![image](https://github.com/wmgcat/42eng/blob/master/media/banner/image.png)
-* Add.image(paths) — added images;
-* image.create(path, left, top, w, h, xoff, yoff, count) — add image on spritelist;
-* image.draw(canvas, x, y, w, h, alpha, xscale, yscale, rotate) — draw image in canvas;
+| method | description |
+| --- | --- |
+| Add.image(paths) | added images |
+| image.create(path, left, top, w, h, xoff, yoff, count, speed) | add image on spritelist |
+| image.draw(canvas, x, y, w, h, alpha, xscale, yscale, rotate) | draw image in canvas |
+| image.copy() | return copy of image |
 
 # socket
 ![socket](https://github.com/wmgcat/42eng/blob/master/media/banner/socket.png)
