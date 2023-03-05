@@ -12,6 +12,16 @@
 | math.log(x, y) | return log |
 | math.lerp(a, b, step) | return A to B with step (0..1) |
 | math.vector(...args) | added vector (alternative new Vector(...args)) |
+
+example:
+```js
+let dir = math.direction(0, 0, 10, 15), speed = 10;
+Add.debug(Math.cos(dir) * speed, Math.sin(dir) * speed);
+```
+
+### vector
+| method | description |
+| --- | --- |
 | vector.add(x, y) | added point to vector |
 | vector.sum(x, y=x, or Vector) | sum all points to x, y (or only x for all params), or other Vector's points|
 | vector.multi(x, y=x or Vector) | it's same thing vector.sum but multiply |
@@ -19,8 +29,8 @@
 
 example:
 ```js
-let dir = math.direction(0, 0, 10, 15), speed = 10;
-Add.debug(Math.cos(dir) * speed, Math.sin(dir) * speed);
+let vector = math.vector(10, 15, 17, 20, 8, 12);
+vector.draw(cvs, 'fill', '#fff');
 ```
 
 ## timer
