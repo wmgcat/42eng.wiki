@@ -1,4 +1,4 @@
-## math
+# math
 ![math](https://github.com/wmgcat/42eng/blob/master/media/banner/math.png)
 | method | description |
 | --- | --- |
@@ -19,7 +19,7 @@ let dir = math.direction(0, 0, 10, 15), speed = 10;
 Add.debug(Math.cos(dir) * speed, Math.sin(dir) * speed);
 ```
 
-### vector
+## vector
 | method | description |
 | --- | --- |
 | vector.add(x, y) | added point to vector |
@@ -33,7 +33,7 @@ let vector = math.vector(10, 15, 17, 20, 8, 12);
 vector.draw(cvs, 'fill', '#fff');
 ```
 
-### collision
+## collision
 ![collision](https://github.com/wmgcat/42eng/blob/master/media/banner/collision.png)
 | method | description |
 | --- | --- |
