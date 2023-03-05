@@ -50,12 +50,12 @@
 * image.draw(canvas, x, y, w, h, alpha, xscale, yscale, rotate) — draw image in canvas;
 
 ## socket
-![math](https://github.com/wmgcat/42eng/blob/master/media/banner/math.png)
+![socket](https://github.com/wmgcat/42eng/blob/master/media/banner/socket.png)
 * socket.init(ip='localhost', port=8080, update) — connect to server, update is function with params server object data;
 * socket.send(type, data) — send data to server;
 
 ## collision
-![math](https://github.com/wmgcat/42eng/blob/master/media/banner/math.png)
+![collision](https://github.com/wmgcat/42eng/blob/master/media/banner/collision.png)
 * collision.rect(px, py, x, y, w, h) — return true if point in rectangle;
 * collision.circle(px, py, x, y, range) — return true if point in circle;
 * collision.mouse.rect(x, y, w, h) — return true if mouse in rectangle;
@@ -64,7 +64,7 @@
 * collision.mouse.gcircle(x, y, range) — return true if GUI mouse in circle;
 
 ## particle
-![math](https://github.com/wmgcat/42eng/blob/master/media/banner/math.png)
+![particle](https://github.com/wmgcat/42eng/blob/master/media/banner/particle.png)
 * particle.create(params, x, y, gui) — added particle with params:
 > * image, frame_spd, frame, is_randomize - work with image module;
 > * life — timer of life particle;
@@ -74,7 +74,7 @@
 * Add.emitter(params, x, y, count, range, gui) - added particles to range, gui - true/false;
 
 ## byte
-![math](https://github.com/wmgcat/42eng/blob/master/media/banner/math.png)
+![byte](https://github.com/wmgcat/42eng/blob/master/media/banner/byte.png)
 * byte.add(keys) — add keys to key;
 * byte.check(keys) - return true if keys in key;
 * byte.clear(keys) — clear keys in key, if no arguments — all clean keys;
@@ -82,19 +82,19 @@
 > * mouse: uclick, dclick, move, hover;
 
 ## save
-![math](https://github.com/wmgcat/42eng/blob/master/media/banner/math.png)
+![save](https://github.com/wmgcat/42eng/blob/master/media/banner/save.png)
 * save.save(data, is_cloud=false) — saving localStorage/cloud data, if data is Object, it to convert JSON.stringify;
 * save.load(key, is_cloud=false) — loading localStorage/cloud data, return data if key finded;
 * save.check(key, is_cloud=false) — return true if key is exist;
 * save.clear(key, is_cloud=false) — clear key in localStorage/cloud data;
 
 ## language
-![math](https://github.com/wmgcat/42eng/blob/master/media/banner/math.png)
+![language](https://github.com/wmgcat/42eng/blob/master/media/banner/language.png)
 * Add.language(path, short, is_first=false) — loading language pack;
 * language.use(text, arg0..N) — translate text with path (example: ach.food), if need to use arguments, using %s (example: ach.food %s);
 
 ## audio
-![math](https://github.com/wmgcat/42eng/blob/master/media/banner/math.png)
+![audio](https://github.com/wmgcat/42eng/blob/master/media/banner/audio.png)
 it's coming...
 
 ## vector
