@@ -124,6 +124,15 @@ gr.text('hello world', 30, 32 + Math.sin(current_time * .005) * 8, '#0f0', .5, 1
 | image.draw(canvas, x, y, w, h, alpha, xscale, yscale, rotate) | draw image in canvas |
 | image.copy() | return copy of image |
 
+example:
+```js
+let img = false;
+Add.image('./images/test.png').then(id => { img = image.create(id, 0, 0, 16, 16, 8, 12, 5, .125); });
+if (img) {
+  img.draw(canvas.cvs, 50, 50, 48, 48, 1, 1, 1, 45);
+}
+```
+
 # socket
 ![socket](https://github.com/wmgcat/42eng/blob/master/media/banner/socket.png)
 * socket.init(ip='localhost', port=8080, update) — connect to server, update is function with params server object data;
