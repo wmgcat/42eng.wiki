@@ -1,4 +1,4 @@
-## setup
+# setup
 index.html:
 ```html
 <!doctype html>
@@ -35,7 +35,7 @@ let canvas = Add.canvas(() => {
 canvas.update();
 ```
 
-## cfg
+# cfg
 | parametr | description |
 | --- | --- |
 | title | default is '42eng.js', change it to project name |
@@ -44,13 +44,13 @@ canvas.update();
 | zoom | scale all game objects, default is 1 |
 | modulepath | default path to folder of modules, default is './modules/' |
 
-### build
+## build
 | parametr | description |
 | --- | --- |
 | v | engine version |
 | href | link to this repository or game |
 
-### window
+## window
 | parametr | description |
 | --- | --- |
 | width | set canvas width, default is 800 |
@@ -58,7 +58,7 @@ canvas.update();
 | fullscreen | set canvas to full webpage site and set width/height is 100% |
 | id | element id for canvas, if id not found that create new canvas auto, default is game |
 
-## functions
+# functions
 | method | description |
 | --- | --- |
 | Add.canvas(init, update, draw) | initialize canvas game |
@@ -73,7 +73,7 @@ canvas.update();
 | Eng.copy(object) | return copy of object |
 | Eng.console() | return info about engine |
 
-## error codes
+# error codes
 | code | key | description |
 | --- | --- | --- |
 | 1 | NOFILE | File is not find |
