@@ -79,6 +79,16 @@ if (_timer.check(true)) {
 | search.count(name) | return count of objects |
 | search.key(name, key, value) | return objects with finded name and key values |
 
+example:
+```js
+let objs = search.key('test', 'item', 'sword');
+if (objs) {
+  objs.forEacH(obj => {
+    Add.debug('find object id: ', obj.id);
+  });
+}
+```
+
 # graphics
 ![graphics](https://github.com/wmgcat/42eng/blob/master/media/banner/graphics.png)
 * Add.font(name, path) — added font and return true;
