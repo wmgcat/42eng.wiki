@@ -23,7 +23,7 @@
 | timer.reset(x) | reset timer to start point or to x point |
 
 ## search
-![math](https://github.com/wmgcat/42eng/blob/master/media/banner/math.png)
+![search](https://github.com/wmgcat/42eng/blob/master/media/banner/search.png)
 * search.distance(name, x, y, distance, offset=0) — return finded objects with assign name and distance;
 * search.id(id) — return object finded for id;
 * search.search(name) — return objects with finded names, if name = 'all' return all exist objects;
@@ -31,7 +31,7 @@
 * search.key(name, key, value) — return objects with finded name and key values;
 
 ## graphics
-![math](https://github.com/wmgcat/42eng/blob/master/media/banner/math.png)
+![graphics](https://github.com/wmgcat/42eng/blob/master/media/banner/graphics.png)
 * Add.font(name, path) — added font and return true;
 * graphics.init(canvas) — return graphics object;
 * graphics.save(function) — save params under run function and load them before;
@@ -44,7 +44,7 @@
 * graphics.wtext(text, x, y, width, colour='#000', alpha, size=10, font='Arial', type='fill', align, lw) — draw text with width;
 
 ## image
-![math](https://github.com/wmgcat/42eng/blob/master/media/banner/math.png)
+![image](https://github.com/wmgcat/42eng/blob/master/media/banner/image.png)
 * Add.image(paths) — added images;
 * image.create(path, left, top, w, h, xoff, yoff, count) — add image on spritelist;
 * image.draw(canvas, x, y, w, h, alpha, xscale, yscale, rotate) — draw image in canvas;
