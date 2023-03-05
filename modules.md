@@ -37,12 +37,12 @@ vector.draw(cvs, 'fill', '#fff');
 ![collision](https://github.com/wmgcat/42eng/blob/master/media/banner/collision.png)
 | method | description |
 | --- | --- |
-| collision.rect(px, py, x, y, w, h) | return true if point in rectangle |
-| collision.circle(px, py, x, y, range) | return true if point in circle |
-| collision.mouse.rect(x, y, w, h) | return true if mouse in rectangle |
-| collision.mouse.grect(x, y, w, h) | return true if GUI mouse in rectangle |
-| collision.mouse.circle(x, y, range) | return true if mouse in circle |
-| collision.mouse.gcircle(x, y, range) | return true if GUI mouse in circle |
+| math.collision.rect(px, py, x, y, w, h) | return true if point in rectangle |
+| math.collision.circle(px, py, x, y, range) | return true if point in circle |
+| math.collision.mouse.rect(x, y, w, h) | return true if mouse in rectangle |
+| math.collision.mouse.grect(x, y, w, h) | return true if GUI mouse in rectangle |
+| math.collision.mouse.circle(x, y, range) | return true if mouse in circle |
+| math.collision.mouse.gcircle(x, y, range) | return true if GUI mouse in circle |
 
 ## timer
 ![timer](https://github.com/wmgcat/42eng/blob/master/media/banner/timer.png)
