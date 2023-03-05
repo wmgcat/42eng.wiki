@@ -28,6 +28,15 @@ Add.debug(Math.cos(dir) * speed, Math.sin(dir) * speed);
 | timer.count() | return counter timer done |
 | timer.reset(x) | reset timer to start point or to x point |
 
+example:
+```js
+let _timer = timer.create(10);
+if (_timer.check(true)) {
+  Add.debug('_timer is finish');
+  _timer.reset();
+}
+```
+
 ## search
 ![search](https://github.com/wmgcat/42eng/blob/master/media/banner/search.png)
 * search.distance(name, x, y, distance, offset=0) — return finded objects with assign name and distance;
