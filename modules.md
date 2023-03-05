@@ -11,6 +11,8 @@
 | math.distanddir(x1, y1, x2, y2) | return object (dist, dir) |
 | math.log(x, y) | return log |
 | math.lerp(a, b, step) | return A to B with step (0..1) |
+
+example:
 ```js
 let dir = math.direction(0, 0, 10, 15), speed = 10;
 Add.debug(Math.cos(dir) * speed, Math.sin(dir) * speed);
