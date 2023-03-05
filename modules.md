@@ -33,6 +33,17 @@ let vector = math.vector(10, 15, 17, 20, 8, 12);
 vector.draw(cvs, 'fill', '#fff');
 ```
 
+### collision
+![collision](https://github.com/wmgcat/42eng/blob/master/media/banner/collision.png)
+| method | description |
+| --- | --- |
+| collision.rect(px, py, x, y, w, h) | return true if point in rectangle |
+| collision.circle(px, py, x, y, range) | return true if point in circle |
+| collision.mouse.rect(x, y, w, h) | return true if mouse in rectangle |
+| collision.mouse.grect(x, y, w, h) | return true if GUI mouse in rectangle |
+| collision.mouse.circle(x, y, range) | return true if mouse in circle |
+| collision.mouse.gcircle(x, y, range) | return true if GUI mouse in circle |
+
 ## timer
 ![timer](https://github.com/wmgcat/42eng/blob/master/media/banner/timer.png)
 | method | description |
@@ -83,15 +94,6 @@ if (_timer.check(true)) {
 ![socket](https://github.com/wmgcat/42eng/blob/master/media/banner/socket.png)
 * socket.init(ip='localhost', port=8080, update) — connect to server, update is function with params server object data;
 * socket.send(type, data) — send data to server;
-
-## collision
-![collision](https://github.com/wmgcat/42eng/blob/master/media/banner/collision.png)
-* collision.rect(px, py, x, y, w, h) — return true if point in rectangle;
-* collision.circle(px, py, x, y, range) — return true if point in circle;
-* collision.mouse.rect(x, y, w, h) — return true if mouse in rectangle;
-* collision.mouse.grect(x, y, w, h) — return true if GUI mouse in rectangle;
-* collision.mouse.circle(x, y, range) — return true if mouse in circle;
-* collision.mouse.gcircle(x, y, range) — return true if GUI mouse in circle;
 
 ## particle
 ![particle](https://github.com/wmgcat/42eng/blob/master/media/banner/particle.png)
