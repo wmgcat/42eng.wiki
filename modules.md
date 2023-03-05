@@ -51,7 +51,7 @@ if (math.collision.rect(10, 10, 0, 0, 32, 32)) {
 }
 ```
 
-## timer
+# timer
 ![timer](https://github.com/wmgcat/42eng/blob/master/media/banner/timer.png)
 | method | description |
 | --- | --- |
@@ -70,7 +70,7 @@ if (_timer.check(true)) {
 }
 ```
 
-## search
+# search
 ![search](https://github.com/wmgcat/42eng/blob/master/media/banner/search.png)
 * search.distance(name, x, y, distance, offset=0) — return finded objects with assign name and distance;
 * search.id(id) — return object finded for id;
@@ -78,7 +78,7 @@ if (_timer.check(true)) {
 * search.count(name) — return count of objects;
 * search.key(name, key, value) — return objects with finded name and key values;
 
-## graphics
+# graphics
 ![graphics](https://github.com/wmgcat/42eng/blob/master/media/banner/graphics.png)
 * Add.font(name, path) — added font and return true;
 * graphics.init(canvas) — return graphics object;
@@ -91,18 +91,18 @@ if (_timer.check(true)) {
 * graphics.text(text, x, y, colour='#000', alpha, size=10, font='Arial', type='fill', align, widthLine) — draw text, align: horizontal-vertical, when (horizontal: left, right, center, vertical: top, bottom, middle);
 * graphics.wtext(text, x, y, width, colour='#000', alpha, size=10, font='Arial', type='fill', align, lw) — draw text with width;
 
-## image
+# image
 ![image](https://github.com/wmgcat/42eng/blob/master/media/banner/image.png)
 * Add.image(paths) — added images;
 * image.create(path, left, top, w, h, xoff, yoff, count) — add image on spritelist;
 * image.draw(canvas, x, y, w, h, alpha, xscale, yscale, rotate) — draw image in canvas;
 
-## socket
+# socket
 ![socket](https://github.com/wmgcat/42eng/blob/master/media/banner/socket.png)
 * socket.init(ip='localhost', port=8080, update) — connect to server, update is function with params server object data;
 * socket.send(type, data) — send data to server;
 
-## particle
+# particle
 ![particle](https://github.com/wmgcat/42eng/blob/master/media/banner/particle.png)
 * particle.create(params, x, y, gui) — added particle with params:
 > * image, frame_spd, frame, is_randomize - work with image module;
@@ -112,7 +112,7 @@ if (_timer.check(true)) {
 > * scale, scale_start, scale_end — scale particle;
 * Add.emitter(params, x, y, count, range, gui) - added particles to range, gui - true/false;
 
-## byte
+# byte
 ![byte](https://github.com/wmgcat/42eng/blob/master/media/banner/byte.png)
 * byte.add(keys) — add keys to key;
 * byte.check(keys) - return true if keys in key;
@@ -120,14 +120,14 @@ if (_timer.check(true)) {
 > * keys: up, left, right, down, active, mode;
 > * mouse: uclick, dclick, move, hover;
 
-## save
+# save
 ![save](https://github.com/wmgcat/42eng/blob/master/media/banner/save.png)
 * save.save(data, is_cloud=false) — saving localStorage/cloud data, if data is Object, it to convert JSON.stringify;
 * save.load(key, is_cloud=false) — loading localStorage/cloud data, return data if key finded;
 * save.check(key, is_cloud=false) — return true if key is exist;
 * save.clear(key, is_cloud=false) — clear key in localStorage/cloud data;
 
-## language
+# language
 ![language](https://github.com/wmgcat/42eng/blob/master/media/banner/language.png)
 * Add.language(path, short, is_first=false) — loading language pack;
 * language.use(text, arg0..N) — translate text with path (example: ach.food), if need to use arguments, using %s (example: ach.food %s);
