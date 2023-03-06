@@ -178,11 +178,25 @@ particle.create({
 
 # byte
 ![byte](https://github.com/wmgcat/42eng/blob/master/media/banner/byte.png)
-* byte.add(keys) — add keys to key;
-* byte.check(keys) - return true if keys in key;
-* byte.clear(keys) — clear keys in key, if no arguments — all clean keys;
+| method | description |
+| --- | --- |
+| byte.add(keys) | add keys to key |
+| byte.check(keys) | return true if keys in key |
+| byte.clear(keys) | clear keys in key, if no arguments — all clean keys |
+
 > * keys: up, left, right, down, active, mode;
 > * mouse: uclick, dclick, move, hover;
+
+example:
+```js
+if (mouse.x >= canvas.id.width * .5) {
+  byte.add('hover');
+  if (byte.check('uclick')) {
+    Add.debug('mouse is on the right side!');
+    byte.clear('uclick');
+  }
+}
+```
 
 # save
 ![save](https://github.com/wmgcat/42eng/blob/master/media/banner/save.png)
