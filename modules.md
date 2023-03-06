@@ -102,10 +102,11 @@ if (objs) {
 | graphics.circle(x, y, rad, start, end, colour='#000', alpha, type='fill', widthLine)  | draw circle, start and end - radians |
 | graphics.ellipse(x, y, w, h, colour='#000', alpha, type='fill', widthLine) | draw ellipse |
 | graphics.len(text, size=10, font='Arial') | return width text, work with lang.use |
-| graphics.text(text, x, y, colour='#000', alpha, size=10, font='Arial', type='fill', align, widthLine) | draw text, align: horizontal-vertical, when (horizontal: left, right, center, vertical: top, bottom, middle) |
-| graphics.wtext(text, x, y, width, colour='#000', alpha, size=10, font='Arial', type='fill', align, lw) | draw text with width |
+| graphics.text(string, x, y) | draw text |
+| graphics.text(string, x, y, color, alpha, size, font, type, align, widthLine) | draw text with others parameters |
+| graphics.text(string, x, y, width, ...) | draw text width lines |
+| graphics.text(BB, x, y, ...) | draw text width BB codes, include width and other parameters |
 | graphics.parseBB(string) | parse text to object, example: [col=#f00]hello[/col] world, you can use own tags. col - change color, shake - shake text, rainbow - ))) |
-| graphics.drawBB(text, x, y, width, colour='#000', alpha, size=10, font='Arial', type='fill', align, lw) | the same thing as graphics.wtext but using graphic.parseBB |
 
 example:
 ```js
