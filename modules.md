@@ -147,13 +147,34 @@ example:
 
 # particle
 ![particle](https://github.com/wmgcat/42eng/blob/master/media/banner/particle.png)
-* particle.create(params, x, y, gui) — added particle with params:
-> * image, frame_spd, frame, is_randomize - work with image module;
-> * life — timer of life particle;
-> * angle, angle_start, angle_end — rotate particle;
-> * alpha, alpha_start, alpha_end — alpha particle;
-> * scale, scale_start, scale_end — scale particle;
-* Add.emitter(params, x, y, count, range, gui) - added particles to range, gui - true/false;
+| method | description |
+| --- | --- |
+| particle.create(params, x, y, gui) | added particle with params |
+| Add.emitter(params, x, y, count, range, gui) | added particles to range, gui - true/false |
+
+parameters of particle:
+| key | description |
+| --- | --- |
+| image | select image to particle |
+| is_life | set animation image to particle life |
+| current_frame | select start image frame |
+| is_randomize | random select start image frame  |
+| angle, angle_start, angle_end | direction and rotate particle |
+| alpha, alpha_start, alpha_end | alpha particle |
+| scale, scale_start, scale_end | scale particle |
+| life | set timer to life particle |
+| speed | speed particle |
+
+example:
+```js
+particle.create({
+  image: image.create('img.test', 0, 0, 8, 8, 4, 4, 4, .125),
+  scale_start: 0, scale_end: 1,
+  alpha_start: 1, alpha_end: 0,
+  speed: .05, angle_start: 0, angle_end: 359,
+  life: 10
+}, 50, 50);
+```
 
 # byte
 ![byte](https://github.com/wmgcat/42eng/blob/master/media/banner/byte.png)
