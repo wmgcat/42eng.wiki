@@ -200,16 +200,46 @@ if (mouse.x >= canvas.id.width * .5) {
 
 # save
 ![save](https://github.com/wmgcat/42eng/blob/master/media/banner/save.png)
-* save.save(data, is_cloud=false) — saving localStorage/cloud data, if data is Object, it to convert JSON.stringify;
-* save.load(key, is_cloud=false) — loading localStorage/cloud data, return data if key finded;
-* save.check(key, is_cloud=false) — return true if key is exist;
-* save.clear(key, is_cloud=false) — clear key in localStorage/cloud data;
+| method | description |
+| --- | --- |
+| save.save(data) | saving localStorage/cloud data, if data is Object, it to convert JSON.stringify |
+| save.load(key) | loading localStorage/cloud data, return data if key finded |
+| save.check(key) | return true if key is exist |
+| save.clear(key) | clear key in localStorage/cloud data |
+
+example:
+```js
+save.save({
+  uid: Eng.id()
+}).then(data => {
+  Add.debug('saving! data:', data);
+});
+```
 
 # language
 ![language](https://github.com/wmgcat/42eng/blob/master/media/banner/language.png)
-* Add.language(path, short, is_first=false) — loading language pack;
-* language.use(text, arg0..N) — translate text with path (example: ach.food), if need to use arguments, using %s (example: ach.food %s);
+| method | description |
+| --- | --- |
+| Add.language(path, short, is_first=false) | loading language pack |
+| language.use(text, arg0..N) | translate text with path (example: ach.food), if need to use arguments, using %s (example: ach.food %s) |
+
+example:
+```js
+/*
+  [en.json]
+  Data = {
+    'button': {
+     'play': "Play!",
+     'score': "My score: %s"
+    }
+  };
+*/
+Add.language('./en.json', 'en', true);
+let score = 42;
+Add.debug(language.use('button.play'));
+Add.debug(language.use('button.score', 42 + ''));
+```
 
 # audio
 ![audio](https://github.com/wmgcat/42eng/blob/master/media/banner/audio.png)
-it's coming...
+* it's coming...
