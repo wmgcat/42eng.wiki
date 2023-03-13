@@ -181,20 +181,24 @@ particle.create({
 ![byte](https://github.com/wmgcat/42eng/blob/master/media/banner/byte.png)
 | method | description |
 | --- | --- |
-| byte.add(keys) | add keys to key |
-| byte.check(keys) | return true if keys in key |
-| byte.clear(keys) | clear keys in key, if no arguments — all clean keys |
+| Byte(args..) | added new byte's object |
+| byte.add(keys..) | add keys to key |
+| byte.check(keys..) | return true if keys in key |
+| byte.clear(keys..) | clear keys in key, if no arguments — all clean keys |
 
-> * keys: up, left, right, down, active, mode;
-> * mouse: uclick, dclick, move, hover;
+**bind - is default Byte object from engine, if you include byte module to game project**
+default keys:
+* uclick - mouse up click;
+* dclick - mouse down click;
+* hover - mouse hover, change mouse view;
 
 example:
 ```js
 if (mouse.x >= canvas.id.width * .5) {
-  byte.add('hover');
-  if (byte.check('uclick')) {
+  bind.add('hover');
+  if (bind.check('uclick')) {
     Add.debug('mouse is on the right side!');
-    byte.clear('uclick');
+    bind.clear('uclick');
   }
 }
 ```
