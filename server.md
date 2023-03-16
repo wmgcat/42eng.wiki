@@ -1,4 +1,4 @@
-1. install nodejs and npm packet
+1. install nodejs and npm packet:
 ```sh
   npm install -g http-server
 ```
