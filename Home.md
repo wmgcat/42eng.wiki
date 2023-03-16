@@ -10,7 +10,7 @@ _this game engine wrote on pure javascript. it uses canvas 2d and system of modu
 * [functions](https://github.com/wmgcat/42eng/wiki/eng.js#functions)
 * [examples](https://github.com/wmgcat/42eng/tree/master/examples)
 * [editor](https://github.com/wmgcat/editor)
-* [server](https://github.com/wmgcat/42eng/wiki/server)
+* [server](https://github.com/wmgcat/42eng/wiki/eng.js#server)
 
 ## modules
 | 1 | 2 | 3 | 
