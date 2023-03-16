@@ -25,14 +25,16 @@ index.html:
 game.js:
 ```js
 cfg.debug = true;
-let canvas = Add.canvas(() => {
+let canvas = Add.canvas(async () => {
   Add.debug('hello world!');
 }, t => {
 
 }, procent => {
 
 });
-canvas.update();
+canvas.init().then(() => {
+  canvas.update();
+});
 ```
 
 # cfg
