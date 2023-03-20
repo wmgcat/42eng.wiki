@@ -260,4 +260,9 @@ Add.debug(language.use('button.score', 42 + ''));
 ## methods
 | method | description |
 | --- | --- |
-| audio.play(path, loop=false) | play audio |
+| audio.play(audio, loop=false) | play audio |
+| audio.volume(track, value) | set volume to track, range from 1 to 0 |
+| aduio.stop(audio) | stop audio |
+| Add.audio(track, path) | add audio and set track |
+| Add.audio(object) | Added more audios, example: { sounds: './audio/click.mp3', ... } |
+| Eng.focus(value) | set focus to game window, if focus is false the game mutes sounds |
