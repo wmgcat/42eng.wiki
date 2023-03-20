@@ -49,7 +49,14 @@ canvas.init().then(() => {
 ```sh
   openssl genrsa 2048 > key.pem
   openssl req -x509 -days 365 -new -key key.pem -out cert.pem
-  # added your info...
+  # added your info:
+  # country name (2 letter code)
+  # state or province Name (full name)
+  # locality name (eg, city)
+  # organization name (eg, company)
+  # organizational unit name (eg, section)
+  # common name (eg, fully qualified host name)
+  # email address
 ```
 3. create sh script or run command:
 ```sh
