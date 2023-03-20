@@ -247,4 +247,9 @@ Add.debug(language.use('button.score', 42 + ''));
 
 # audio
 ![audio](https://github.com/wmgcat/42eng/blob/master/media/banner/audio.png)
-* it's coming...
+## cfg.setting
+| parameter | description |
+| --- | --- |
+| sounds | Volume sounds track, default is 1 |
+| music | Volume music track, default is 1 |
+| mute | Mute all tracks, default is false |
