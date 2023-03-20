@@ -1,6 +1,6 @@
 # setup
-download actual build 42eng: [releases](https://github.com/wmgcat/42eng/releases)
-index.html:
+1. download actual build 42eng: [releases](https://github.com/wmgcat/42eng/releases)
+2. index.html:
 ```html
 <!doctype html>
 <html>
@@ -23,7 +23,7 @@ index.html:
   <body><script type = 'text/javascript' src = './game.js'></script></body>
 </html>
 ```
-game.js:
+3. game.js:
 ```js
 cfg.debug = true;
 let canvas = Add.canvas(async () => {
