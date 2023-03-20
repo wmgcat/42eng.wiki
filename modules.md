@@ -253,3 +253,11 @@ Add.debug(language.use('button.score', 42 + ''));
 | sounds | Volume sounds track, default is 1 |
 | music | Volume music track, default is 1 |
 | mute | Mute all tracks, default is false |
+| focus | Check focus window, default is false |
+| user | Check first player event, default is false |
+| listener | Max count for track, default is 10 |
+
+## methods
+| method | description |
+| --- | --- |
+| audio.play(path, loop=false) | play audio |
