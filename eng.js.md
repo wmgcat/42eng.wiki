@@ -1,5 +1,5 @@
 # setup
-1. download actual build 42eng: [releases](https://github.com/wmgcat/42eng/releases)
+1. download actual [build 42eng](https://github.com/wmgcat/42eng/releases)
 2. index.html:
 ```html
 <!doctype html>
