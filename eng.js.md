@@ -28,11 +28,12 @@
 ```js
 cfg.debug = true;
 let canvas = Add.canvas(async () => {
+  // init
   Add.debug('hello world!');
 }, t => {
-
+  // update & draw
 }, procent => {
-
+  // loader
 });
 canvas.init().then(() => {
   canvas.update();
