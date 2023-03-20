@@ -97,4 +97,4 @@ canvas.init().then(() => {
 | --- | --- | --- |
 | 1 | NOFILE | File is not find |
 | 2 | NOSUPPORT | Technology is not support |
-| 3 | APIERROR | Error at the API <Platform> |
+| 3 | API | Error at the API <Platform> |
