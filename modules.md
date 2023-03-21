@@ -133,6 +133,7 @@ gr.text('hello world', 30, 32 + Math.sin(current_time * .005) * 8, '#0f0', .5, 1
 | col | [col=#hex]text[/col] |
 | shake | [shake]text[/shake] |
 | link | [link=event]text[/link] |
+| underline | [underline=#hex]text[/underline] |
 
 # image
 ![image](https://github.com/wmgcat/42eng/blob/master/media/banner/image.png)
