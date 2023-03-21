@@ -98,6 +98,7 @@ if (objs) {
 | cfg.color.link.active | color for link hover |
 | cfg.color.link.default | default color for link |
 | cfg.color.rainbow | array of colors for rainbow text |
+| cfg.color.images | link to object with images |
 
 ## methods
 | method | description |
@@ -123,6 +124,14 @@ gr.rect(10, 10, 64, 64, '#f00');
 gr.circle(48, 30, 16, 0, Math.PI * 2, '#ff0', .75);
 gr.text('hello world', 30, 32 + Math.sin(current_time * .005) * 8, '#0f0', .5, 16, 'Consolas', 'fill', 'center-middle');
 ```
+
+## bb-tags
+| tag | description |
+| --- | --- |
+| image | [image]image.link[/image] |
+| rainbow | [rainbow]text[/rainbow] |
+| col | [col=#hex]text[/col] |
+| shake | [shake]text[/shake] |
 
 # image
 ![image](https://github.com/wmgcat/42eng/blob/master/media/banner/image.png)
