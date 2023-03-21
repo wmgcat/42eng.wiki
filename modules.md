@@ -262,7 +262,26 @@ Add.debug(language.use('button.score', 42 + ''));
 | --- | --- |
 | audio.play(audio, loop=false) | play audio |
 | audio.volume(track, value) | set volume to track, range from 1 to 0 |
-| aduio.stop(audio) | stop audio |
+| audio.stop(audio) | stop audio |
 | Add.audio(track, path) | add audio and set track |
 | Add.audio(object) | Added more audios, example: { sounds: './audio/click.mp3', ... } |
 | Eng.focus(value) | set focus to game window, if focus is false the game mutes sounds |
+
+example:
+```js
+// init:
+Add.audio({
+  sounds: './audio/click.mp3',
+  music: './audio/music/1.mp3'
+});
+audio.volume('sounds', 1);
+audio.volume('music', .5);
+
+audio.play('audio.music.1', true);
+
+// update:
+if (bind.check('uclick')) {
+  audio.play('audio.click');
+  bind.clear('uclick');
+}
+```
