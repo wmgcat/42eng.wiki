@@ -20,3 +20,10 @@ _this game engine wrote on pure javascript. it uses canvas 2d and system of modu
 | [collision](https://github.com/wmgcat/42eng/wiki/modules#collision) | [particle](https://github.com/wmgcat/42eng/wiki/modules#particle) | [byte](https://github.com/wmgcat/42eng/wiki/modules#byte) |
 | [save](https://github.com/wmgcat/42eng/wiki/modules#save) | [language](https://github.com/wmgcat/42eng/wiki/modules#language) |  |
 | [vector](https://github.com/wmgcat/42eng/wiki/modules#vector) | [audio](https://github.com/wmgcat/42eng/wiki/modules#audio) | |
+
+## submodules
+| 1 | 2 | 3 |
+| --- | --- | --- |
+| [adv](https://github.com/wmgcat/42eng/wiki/submodules#adv) | | |
+| [yandex](https://github.com/wmgcat/42eng/wiki/submodules#yandex) | | |
+| [vk](https://github.com/wmgcat/42eng/wiki/submodules#vk) | | |
