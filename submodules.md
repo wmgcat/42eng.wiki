@@ -7,3 +7,16 @@
 | adv.profile() | return object with methods for player profile |
 | adv.leaderboards.add(leaderboard, score) | set score for leaderboard |
 | adv.leaderboards.get(leaderboard) | get score for leaderboard or false |
+
+example:
+```js
+// init:
+adv.init('yandex').then(mode => {
+  adv.fullscreen().then(e => {
+    Add.debug('adv is init and show fullscreeen ads');
+    adv.leaderboards.get('test').then(data => {
+      Add.debug('my score is ', data);
+    });
+  });
+});
+```
