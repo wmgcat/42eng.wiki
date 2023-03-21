@@ -92,6 +92,14 @@ if (objs) {
 
 # graphics
 ![graphics](https://github.com/wmgcat/42eng/blob/master/media/banner/graphics.png)
+## cfg
+| parameter | description |
+| --- | ---|
+| cfg.color.link.active | color for link hover |
+| cfg.color.link.default | default color for link |
+| cfg.color.rainbow | array of colors for rainbow text |
+
+## methods
 | method | description |
 | --- | --- |
 | Add.font(name, path) | added font and return true |
