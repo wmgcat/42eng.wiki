@@ -1,4 +1,4 @@
-![42eng-title](https://github.com/wmgcat/42eng/blob/master/media/42eng.png)
+42eng
 
 ## about
 _this game engine wrote on pure javascript. it uses canvas 2d and system of modules_
