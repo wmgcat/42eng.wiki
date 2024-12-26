@@ -1,8 +1,5 @@
-42eng
-
-## about
+# 42eng
 _this game engine wrote on pure javascript. it uses canvas 2d and system of modules_
-![model-title](https://github.com/wmgcat/42eng/blob/master/media/model.png)
 
 ## setup and other
 * [setup](https://github.com/wmgcat/42eng/wiki/eng.js#setup)
