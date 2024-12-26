@@ -117,7 +117,7 @@ module.exports = {
 ```js
 import { Game } from './42eng/eng.js';
 
-export const _Game = new Game('game', {
+export const _Game = new Game('game', { // cfg:
   smooth: false,
   percent: 1,
   hideCursor: false,
