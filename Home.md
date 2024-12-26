@@ -17,17 +17,20 @@ _this game engine wrote on pure javascript. it uses canvas 2d and system of modu
 
 ## index.js
 ```js
-cfg.debug = true;
-let canvas = Add.canvas(async () => {
-  // init
-  Add.debug('hello world!');
-}, t => {
-  // update & draw
-}, procent => {
-  // loader
+import { Game } from '../42eng/eng.js';
+
+export const _Game = new Game('game', {
+  smooth: false,
+  percent: 1,
+  hideCursor: false,
+  pixel: true,
+  hdrmax: false,
+  multitab: true
 });
-canvas.init().then(() => {
-  canvas.update();
+
+_Game.loaded = true;
+_Game.update((dt, cvs, ratio) => {
+  cvs.rect(0, 0, cvs.w, cvs.h, '#acc656');
 });
 ```
 
