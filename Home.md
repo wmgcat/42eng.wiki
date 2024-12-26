@@ -15,7 +15,7 @@ _this game engine wrote on pure javascript. it uses canvas 2d and system of modu
 </html>
 ```
 
-## index.js:
+## index.js
 ```js
 cfg.debug = true;
 let canvas = Add.canvas(async () => {
