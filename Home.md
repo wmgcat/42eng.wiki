@@ -11,6 +11,6 @@ _this game engine wrote on pure javascript. it uses canvas 2d and system of modu
     <meta charset = 'utf-8'>
     <script type = 'text/javascript' src = './42eng/eng.js'></script>
   </head>
-  <body><script type = 'text/javascript' src = './game.js'></script></body>
+  <body><script type = 'text/javascript' src = './index.js'></script></body>
 </html>
 ```
