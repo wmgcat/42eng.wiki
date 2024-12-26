@@ -1,8 +1,16 @@
 # 42eng
 _this game engine wrote on pure javascript. it uses canvas 2d and system of modules_
 
-## setup and other
-* [setup](https://github.com/wmgcat/42eng/wiki/eng.js#setup)
-* [cfg](https://github.com/wmgcat/42eng/wiki/eng.js#cfg)
-* [functions](https://github.com/wmgcat/42eng/wiki/eng.js#functions)
-* [examples](https://github.com/wmgcat/42eng/tree/master/examples)
+## index.html
+```html
+<!doctype html>
+<html>
+  <head>
+    <title>game_title</title>
+    <meta name = 'viewport' content = 'width = device-width, user-scalable = no'>
+    <meta charset = 'utf-8'>
+    <script type = 'text/javascript' src = './42eng/eng.js'></script>
+  </head>
+  <body><script type = 'text/javascript' src = './game.js'></script></body>
+</html>
+```
