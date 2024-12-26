@@ -37,3 +37,27 @@ _this game engine wrote on pure javascript. it uses canvas 2d and system of modu
 | height | set canvas height, default is 600 |
 | fullscreen | set canvas to full webpage site and set width/height is 100% |
 | id | element id for canvas, if id not found that create new canvas auto, default is game |
+
+## server
+### install nodejs and npm packet:
+```sh
+  npm install -g http-server
+```
+### create ssl sertificates in the game folder:
+```sh
+  openssl genrsa 2048 > key.pem
+  openssl req -x509 -days 365 -new -key key.pem -out cert.pem
+  # added your info:
+  # country name (2 letter code)
+  # state or province Name (full name)
+  # locality name (eg, city)
+  # organization name (eg, company)
+  # organizational unit name (eg, section)
+  # common name (eg, fully qualified host name)
+  # email address
+```
+### create sh script or run command:
+```sh
+  http-server --ssl -c-1 -p 4242 -a 127.0.0.1
+```
+### connect to website https://127.0.0.1:4242
