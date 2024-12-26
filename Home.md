@@ -1,22 +1,121 @@
 # 42eng
 _this game engine wrote on pure javascript. it uses canvas 2d and system of modules_
 
-## index.html
-```html
-<!doctype html>
-<html>
-  <head>
-    <title>empty</title>
-  </head>
-  <body>
-    <canvas id = 'game'></canvas>
-  </body>
-</html>
+## package.json
+```json
+{
+  "name": "Project Name",
+  "version": "1.0.0",
+  "description": "Project description",
+  "scripts": {
+    "dev": "rspack serve",
+    "build": "rspack -w"
+  },
+  "keywords": [],
+  "author": "You Name",
+  "license": "ISC",
+  "dependencies": {
+    "@babel/core": "^7.26.0",
+    "@babel/preset-env": "^7.26.0",
+    "@rspack/cli": "^1.1.8",
+    "@rspack/core": "^1.1.8",
+    "@rspack/plugin-html": "^0.5.8",
+    "babel-loader": "^9.2.1",
+    "csv-loader": "^3.0.5"
+  }
+}
+```
+
+## rspack.config.js
+```js
+const HtmlRspackPlugin = require('@rspack/plugin-html').default,
+      path = require('path');
+
+module.exports = {
+  entry: './index.js',
+  output: {
+    path: path.resolve(__dirname, 'dist'),
+    filename: 'index.bundle.js',
+    publicPath: ''
+  },
+  devServer: {
+    static: { directory: path.join(__dirname, 'dist') },
+    compress: false,
+    open: true,
+    hot: false,
+    liveReload: true,
+    port: 8080,
+    client: {
+      overlay: false,
+      reconnect: 3,
+      progress: true
+    }
+  },
+  module: {
+    rules: [
+      {
+        test: /\.js$/i,
+        use: 'babel-loader'
+      },
+      {
+        test: /\.(png|jpg|svg|mp3|gif)$/i,
+        type: 'asset',
+        parser: {
+          dataUrlCondition: {
+            maxSize: 8192
+          }
+        }
+      },
+      {
+        test: /\.csv$/,
+        use: {
+          loader: 'csv-loader',
+          options: {
+            dynamicTyping: true,
+            header: false,
+            skipEmptyLines: true
+          }
+        }
+      }
+    ]
+  },
+  plugins: [
+    new HtmlRspackPlugin({
+      inject: false,
+      filename: 'index.html',
+      templateContent: ({ compilation }) => {
+        const js = compilation.assets['main.bundle.js'].source(),
+              title = 'Project Name';
+        return `
+          <!doctype html>
+          <html>
+            <head>
+              <title>${title}</title>
+              <meta charset = 'utf-8'>
+              <meta name = 'viewport' content = 'width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, shrink-to-fit=no'>
+            </head>
+            <body>
+              <canvas id = 'game'></canvas>
+              <script type = 'text/javascript'>${js}</script>
+            </body>
+          </html>
+        `;
+      }
+    })
+  ],
+  performance: {
+    maxEntrypointSize: 512000,
+    maxAssetSize: 512000
+  },
+  optimization: {
+    minimize: true
+  }
+};
 ```
 
 ## index.js
 ```js
-import { Game } from '../42eng/eng.js';
+import { Game } from './42eng/eng.js';
 
 export const _Game = new Game('game', {
   smooth: false,
@@ -55,27 +154,3 @@ _Game.update((dt, cvs, ratio) => {
 | height | set canvas height, default is 600 |
 | fullscreen | set canvas to full webpage site and set width/height is 100% |
 | id | element id for canvas, if id not found that create new canvas auto, default is game |
-
-## server
-1. install nodejs and npm packet:
-```sh
-  npm install -g http-server
-```
-and create ssl sertificates in the game folder:
-```sh
-  openssl genrsa 2048 > key.pem
-  openssl req -x509 -days 365 -new -key key.pem -out cert.pem
-  # added your info:
-  # country name (2 letter code)
-  # state or province Name (full name)
-  # locality name (eg, city)
-  # organization name (eg, company)
-  # organizational unit name (eg, section)
-  # common name (eg, fully qualified host name)
-  # email address
-```
-2. create sh script or run command:
-```sh
-  http-server --ssl -c-1 -p 4242 -a 127.0.0.1
-```
-3. connect to website https://127.0.0.1:4242
