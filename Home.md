@@ -1,5 +1,5 @@
 # 42eng
-_this game engine wrote on pure javascript. it uses canvas 2d and system of modules_
+42eng is a game engine written in pure JavaScript using WebGL for high-performance graphics. This project is designed for developing games with fast rendering and flexible configuration.
 
 ## package.json
 ```json
@@ -133,24 +133,21 @@ _Game.update((dt, cvs, ratio) => {
 ```
 
 ## cfg
-| parametr | description |
+| parameter | description |
 | --- | --- |
-| title | default is '42eng.js', change it to project name |
-| debug | mode view Add.debug logs on console, default is false |
-| grid | map grid, default is 32 |
-| zoom | scale all game objects, default is 1 |
-| modulepath | default path to folder of modules, default is './modules/' |
+| title | Default is '42eng.js', change it to the project name |
+| debug | Enables debug mode and adds debug logs to the console, default is false |
 
 ### build
-| parametr | description |
+| parameter | description |
 | --- | --- |
-| v | engine version |
-| href | link to this repository or game |
+| v | Engine version |
+| href | Link to this repository or game |
 
 ### window
-| parametr | description |
+| parameter | description |
 | --- | --- |
-| width | set canvas width, default is 800 |
-| height | set canvas height, default is 600 |
-| fullscreen | set canvas to full webpage site and set width/height is 100% |
-| id | element id for canvas, if id not found that create new canvas auto, default is game |
+| width | Set canvas width, default is 800 |
+| height | Set canvas height, default is 600 |
+| fullscreen | Set canvas to fullscreen (100% width/height) |
+| id | Element id for canvas, if id not found that create new canvas auto, default is **game** |
